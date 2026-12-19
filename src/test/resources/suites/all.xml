@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QA Automation - all" parallel="none">
+  <test name="all tests">
+    <classes><class name="qa.tests.web.SiteTests"/><class name="qa.tests.mobile.WikipediaTests"/></classes>
+  </test>
+</suite>
